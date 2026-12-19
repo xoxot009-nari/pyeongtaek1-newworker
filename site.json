@@ -1,0 +1,33 @@
+{
+  "name": "평택동부고속화도로 민간투자사업 1공구",
+  "codePrefix": "PTK",
+  "idDomain": "hl-pyeongtaek1.site",
+  "firebase": {
+    "apiKey": "",
+    "authDomain": "",
+    "projectId": "",
+    "storageBucket": "",
+    "messagingSenderId": "",
+    "appId": ""
+  },
+  "companies": [
+    "광혁건설",
+    "중정공영",
+    "대로건설",
+    "아시아나IDT",
+    "정국토건",
+    "재영전기",
+    "투인산업",
+    "세진기술개발",
+    "주성엔지니어링",
+    "태광피씨건설",
+    "디앤아이한라",
+    "천수녹화조경",
+    "SB건설",
+    "다혜건설",
+    "한경기전",
+    "세라코",
+    "에스알디코리아",
+    "에스티"
+  ]
+}
