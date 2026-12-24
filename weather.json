@@ -1,12 +1,13 @@
 {
-  "status": "unknown",
-  "checkedAt": "",
-  "attemptedAt": "2026-12-24T02:35:11.661467+00:00",
+  "status": "none",
+  "checkedAt": "2026-12-24T03:28:24.632622+00:00",
+  "attemptedAt": "2026-12-24T03:28:23.669602+00:00",
   "source": "KMA",
   "region": "평택",
   "regionCode": "L1012500",
   "location": "경기도 평택시 (평택동부고속화도로 1공구)",
   "basis": "effective",
-  "errorCode": "EMPTY_OR_UNRECOGNIZED_RESPONSE",
-  "errorMessage": "빈 응답 또는 미확인 구조입니다. 특보 없음으로 판단하지 않습니다."
+  "recordCount": 1,
+  "targetRecordCount": 0,
+  "preliminary": false
 }
