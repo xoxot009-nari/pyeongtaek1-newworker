@@ -1,12 +1,13 @@
 {
-  "status": "unknown",
-  "checkedAt": "",
-  "attemptedAt": "2026-12-24T14:26:02.846808+00:00",
+  "status": "none",
+  "checkedAt": "2026-12-24T15:25:23.060026+00:00",
+  "attemptedAt": "2026-12-24T15:25:20.979893+00:00",
   "source": "KMA",
   "region": "평택",
   "regionCode": "L1012500",
   "location": "경기도 평택시 (평택동부고속화도로 1공구)",
   "basis": "effective",
-  "errorCode": "TIMEOUT",
-  "errorMessage": "GitHub 실행 서버에서 기상청에 정상 연결하지 못했습니다."
+  "recordCount": 3,
+  "targetRecordCount": 0,
+  "preliminary": false
 }
