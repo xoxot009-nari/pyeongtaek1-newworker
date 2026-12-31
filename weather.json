@@ -1,13 +1,12 @@
 {
-  "status": "advisory",
-  "checkedAt": "2026-12-31T22:57:46.429721+00:00",
-  "attemptedAt": "2026-12-31T22:56:44.152926+00:00",
+  "status": "unknown",
+  "checkedAt": "",
+  "attemptedAt": "2026-12-31T23:38:15.065207+00:00",
   "source": "KMA",
   "region": "평택",
   "regionCode": "L1012500",
   "location": "경기도 평택시 (평택동부고속화도로 1공구)",
   "basis": "effective",
-  "recordCount": 343,
-  "targetRecordCount": 1,
-  "preliminary": false
+  "errorCode": "HTTP_504",
+  "errorMessage": "기상청 서버가 HTTP 오류를 반환했습니다."
 }
