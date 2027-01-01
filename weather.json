@@ -1,13 +1,13 @@
 {
   "status": "advisory",
-  "checkedAt": "2027-01-01T02:38:46.624666+00:00",
-  "attemptedAt": "2027-01-01T02:38:25.319127+00:00",
+  "checkedAt": "2027-01-01T03:41:19.091587+00:00",
+  "attemptedAt": "2027-01-01T03:40:20.116516+00:00",
   "source": "KMA",
   "region": "평택",
   "regionCode": "L1012500",
   "location": "경기도 평택시 (평택동부고속화도로 1공구)",
   "basis": "effective",
-  "recordCount": 287,
+  "recordCount": 261,
   "targetRecordCount": 1,
   "preliminary": false
 }
